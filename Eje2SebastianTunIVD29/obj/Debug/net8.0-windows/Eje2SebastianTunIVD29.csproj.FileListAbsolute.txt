@@ -1,0 +1,16 @@
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\bin\Debug\net8.0-windows\Eje2SebastianTunIVD29.exe
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\bin\Debug\net8.0-windows\Eje2SebastianTunIVD29.deps.json
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\bin\Debug\net8.0-windows\Eje2SebastianTunIVD29.runtimeconfig.json
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\bin\Debug\net8.0-windows\Eje2SebastianTunIVD29.dll
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\bin\Debug\net8.0-windows\Eje2SebastianTunIVD29.pdb
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.Form1.resources
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.csproj.GenerateResource.cache
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.AssemblyInfoInputs.cache
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.AssemblyInfo.cs
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.csproj.CoreCompileInputs.cache
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.dll
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\refint\Eje2SebastianTunIVD29.dll
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.pdb
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\Eje2SebastianTunIVD29.genruntimeconfig.cache
+C:\Users\LABORATORIO\source\repos\Eje2SebastianTunIVD29\Eje2SebastianTunIVD29\obj\Debug\net8.0-windows\ref\Eje2SebastianTunIVD29.dll
